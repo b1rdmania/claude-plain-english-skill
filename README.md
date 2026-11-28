@@ -1,4 +1,4 @@
-# Plain English for Claude Code and Codex
+# Plain English for Claude Code, Codex and Grok Bot
 
 <img src="assets/plain-english-logo.png" alt="Plain English logo" width="160">
 
@@ -172,6 +172,20 @@ npx skills add b1rdmania/claude-plain-english-skill --full-depth
 ```
 
 Invoke `$plain-english` for essays, posts, emails, marketing copy, and other voice-led prose. Invoke `$simple-english` for READMEs, runbooks, procedures, error messages, incident reports, API guides, or an explicit ASD-STE100 request. Codex can also select either skill from its description.
+
+### Grok Bot
+
+Paste this into a Grok Bot conversation:
+
+```
+Install the skill from https://github.com/b1rdmania/claude-plain-english-skill. Read the repo's AGENTS.md for instructions.
+```
+
+Check it under Settings > Plugins > Yours.
+
+### Grok Build
+
+Grok Build reads Claude Code plugins and skills, so the Claude Code install works there too.
 
 ## Plugin distribution
 
